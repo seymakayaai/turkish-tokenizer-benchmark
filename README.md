@@ -1,5 +1,7 @@
 # Turkish Tokenizer Benchmark
 
+![tests](https://github.com/seymakayaai/turkish-tokenizer-benchmark/actions/workflows/tests.yml/badge.svg)
+
 I spend a lot of my time feeding Turkish receipts to language models. At some point the bills started looking bigger than the amount of text going in, and the culprit turned out to be tokens.
 
 Before a model reads anything, a tokenizer chops the text into pieces, and you pay per piece. English gets big, efficient pieces. Turkish builds words by stacking suffixes, so it often gets shredded. Then I saw a post comparing how many tokens a few models need for *Çekoslovakyalılaştıramadıklarımızdanmışsınız*, and I wanted to check it properly, with more than one word.
