@@ -1,0 +1,109 @@
+tokenizer,word,tokens,split
+Words (whitespace),ev,1,ev
+Words (whitespace),kitap,1,kitap
+Words (whitespace),fatura,1,fatura
+Words (whitespace),öğretmenlerimizden,1,öğretmenlerimizden
+Words (whitespace),kütüphanedekilerden,1,kütüphanedekilerden
+Words (whitespace),faturalandırılmamış,1,faturalandırılmamış
+Words (whitespace),gidemeyeceğimizi,1,gidemeyeceğimizi
+Words (whitespace),güzelleştirilemeyecek,1,güzelleştirilemeyecek
+Words (whitespace),değerlendirilemeyeceğinden,1,değerlendirilemeyeceğinden
+Words (whitespace),kullanılamayabileceklerinden,1,kullanılamayabileceklerinden
+Words (whitespace),Çekoslovakyalılaştıramadıklarımızdanmışsınız,1,Çekoslovakyalılaştıramadıklarımızdanmışsınız
+Words (whitespace),Muvaffakiyetsizleştiricileştiriveremeyebileceklerimizdenmişsinizcesine,1,Muvaffakiyetsizleştiricileştiriveremeyebileceklerimizdenmişsinizcesine
+GPT-4o / GPT-5 (o200k_base),ev,1,ev
+GPT-4o / GPT-5 (o200k_base),kitap,2,kit|ap
+GPT-4o / GPT-5 (o200k_base),fatura,2,f|atura
+GPT-4o / GPT-5 (o200k_base),öğretmenlerimizden,7,ö|ğ|ret|men|ler|imiz|den
+GPT-4o / GPT-5 (o200k_base),kütüphanedekilerden,8,k|üt|ü|phan|ed|ek|iler|den
+GPT-4o / GPT-5 (o200k_base),faturalandırılmamış,6,f|atural|andır|ıl|mam|ış
+GPT-4o / GPT-5 (o200k_base),gidemeyeceğimizi,6,g|idem|eye|ce|ğim|izi
+GPT-4o / GPT-5 (o200k_base),güzelleştirilemeyecek,7,g|üz|elle|ştir|ile|meye|cek
+GPT-4o / GPT-5 (o200k_base),değerlendirilemeyeceğinden,9,de|ğ|erl|endir|ile|meye|ce|ğ|inden
+GPT-4o / GPT-5 (o200k_base),kullanılamayabileceklerinden,7,k|ullan|ı|lam|ay|abilecek|lerinden
+GPT-4o / GPT-5 (o200k_base),Çekoslovakyalılaştıramadıklarımızdanmışsınız,18,Ç|ek|os|lov|ak|yal|ı|la|şt|ı|ram|ad|ık|larımız|dan|mış|s|ınız
+GPT-4o / GPT-5 (o200k_base),Muvaffakiyetsizleştiricileştiriveremeyebileceklerimizdenmişsinizcesine,24,M|uv|aff|ak|iy|ets|iz|le|ştir|ic|ile|ştir|iver|em|ey|eb|ilecek|ler|imiz|den|miş|siniz|ces|ine
+GPT-4 (cl100k_base),ev,1,ev
+GPT-4 (cl100k_base),kitap,2,kit|ap
+GPT-4 (cl100k_base),fatura,2,f|atura
+GPT-4 (cl100k_base),öğretmenlerimizden,8,ö|ğ|ret|men|ler|im|iz|den
+GPT-4 (cl100k_base),kütüphanedekilerden,8,k|üt|ü|phan|ed|ek|iler|den
+GPT-4 (cl100k_base),faturalandırılmamış,8,f|atural|and|ır|ı|lm|am|ış
+GPT-4 (cl100k_base),gidemeyeceğimizi,7,gid|em|eye|ce|ğ|im|izi
+GPT-4 (cl100k_base),güzelleştirilemeyecek,8,g|üz|elle|ştir|ile|m|eye|cek
+GPT-4 (cl100k_base),değerlendirilemeyeceğinden,10,de|ğer|l|endir|ile|m|eye|ce|ğ|inden
+GPT-4 (cl100k_base),kullanılamayabileceklerinden,9,k|ullan|ı|lam|ay|abile|cek|ler|inden
+GPT-4 (cl100k_base),Çekoslovakyalılaştıramadıklarımızdanmışsınız,21,Ç|ek|os|lovak|yal|ı|la|şt|ı|ram|ad|ıkl|ar|ım|ız|dan|m|ış|s|ını|z
+GPT-4 (cl100k_base),Muvaffakiyetsizleştiricileştiriveremeyebileceklerimizdenmişsinizcesine,28,M|uv|aff|aki|y|ets|iz|le|ştir|ic|ile|ştir|iver|em|ey|eb|ile|cek|ler|im|iz|den|mi|ş|sin|iz|ces|ine
+Gemma 4,ev,1,ev
+Gemma 4,kitap,2,kit|ap
+Gemma 4,fatura,2,f|atura
+Gemma 4,öğretmenlerimizden,6,ö|ğ|ret|men|lerimiz|den
+Gemma 4,kütüphanedekilerden,6,k|ütü|phan|ed|ek|ilerden
+Gemma 4,faturalandırılmamış,6,fat|ural|andır|ıl|mam|ış
+Gemma 4,gidemeyeceğimizi,5,gid|em|eye|ceğim|izi
+Gemma 4,güzelleştirilemeyecek,7,g|üz|elle|ştir|ile|meye|cek
+Gemma 4,değerlendirilemeyeceğinden,7,de|ğer|lendir|ile|meye|ceğ|inden
+Gemma 4,kullanılamayabileceklerinden,7,k|ullan|ı|lam|ay|abilecek|lerinden
+Gemma 4,Çekoslovakyalılaştıramadıklarımızdanmışsınız,16,Ç|ek|os|lov|aky|alı|laşt|ı|ram|ad|ık|larımız|dan|mış|s|ınız
+Gemma 4,Muvaffakiyetsizleştiricileştiriveremeyebileceklerimizdenmişsinizcesine,21,M|uv|aff|ak|iy|ets|iz|leştir|icile|ştir|iver|em|ey|eb|ilecek|lerimiz|den|miş|siniz|ces|ine
+Gemma 2,ev,1,ev
+Gemma 2,kitap,2,kit|ap
+Gemma 2,fatura,2,f|atura
+Gemma 2,öğretmenlerimizden,6,ö|ğ|retmen|ler|imiz|den
+Gemma 2,kütüphanedekilerden,6,k|ütü|phane|dek|iler|den
+Gemma 2,faturalandırılmamış,5,fat|ural|andır|ıl|mamış
+Gemma 2,gidemeyeceğimizi,5,g|ide|meye|ceğim|izi
+Gemma 2,güzelleştirilemeyecek,7,g|üz|elle|şti|rile|meye|cek
+Gemma 2,değerlendirilemeyeceğinden,8,de|ğer|len|diri|le|meye|ceğ|inden
+Gemma 2,kullanılamayabileceklerinden,7,k|ullan|ıla|may|abile|cek|lerinden
+Gemma 2,Çekoslovakyalılaştıramadıklarımızdanmışsınız,16,Ç|ek|os|lovak|yal|ı|laş|tı|ra|mad|ık|larımız|dan|mış|s|ınız
+Gemma 2,Muvaffakiyetsizleştiricileştiriveremeyebileceklerimizdenmişsinizcesine,23,Mu|va|ff|aki|yet|siz|leşti|ri|cile|şti|river|eme|yeb|ile|cek|ler|imiz|den|miş|sin|iz|ces|ine
+Qwen 3.5,ev,1,ev
+Qwen 3.5,kitap,2,kit|ap
+Qwen 3.5,fatura,2,f|atura
+Qwen 3.5,öğretmenlerimizden,6,ö|ğ|ret|men|lerimiz|den
+Qwen 3.5,kütüphanedekilerden,8,k|üt|ü|phan|ed|ek|iler|den
+Qwen 3.5,faturalandırılmamış,6,f|atural|andır|ılm|am|ış
+Qwen 3.5,gidemeyeceğimizi,6,gid|em|eye|ce|ğ|imizi
+Qwen 3.5,güzelleştirilemeyecek,7,g|üz|elle|ştir|ile|meye|cek
+Qwen 3.5,değerlendirilemeyeceğinden,8,de|ğer|lendir|ile|meye|ce|ğ|inden
+Qwen 3.5,kullanılamayabileceklerinden,7,k|ullan|ı|lam|ay|abilecek|lerinden
+Qwen 3.5,Çekoslovakyalılaştıramadıklarımızdanmışsınız,16,Ç|ek|os|lovak|yal|ıla|şt|ı|ram|ad|ıklar|ımız|dan|mış|s|ınız
+Qwen 3.5,Muvaffakiyetsizleştiricileştiriveremeyebileceklerimizdenmişsinizcesine,20,M|uv|aff|aki|y|ets|iz|leştir|icile|ştir|iver|em|ey|ebilecek|lerimiz|den|miş|siniz|ces|ine
+Qwen 2.5,ev,1,ev
+Qwen 2.5,kitap,2,kit|ap
+Qwen 2.5,fatura,2,f|atura
+Qwen 2.5,öğretmenlerimizden,6,öğret|men|ler|im|iz|den
+Qwen 2.5,kütüphanedekilerden,8,k|üt|ü|phan|ed|ek|iler|den
+Qwen 2.5,faturalandırılmamış,7,f|atural|and|ır|ılm|am|ış
+Qwen 2.5,gidemeyeceğimizi,7,gid|em|eye|ce|ğ|im|izi
+Qwen 2.5,güzelleştirilemeyecek,7,g|üz|elle|ştir|ile|meye|cek
+Qwen 2.5,değerlendirilemeyeceğinden,9,de|ğer|l|endir|ile|meye|ce|ğ|inden
+Qwen 2.5,kullanılamayabileceklerinden,9,k|ullan|ı|lam|ay|abile|cek|ler|inden
+Qwen 2.5,Çekoslovakyalılaştıramadıklarımızdanmışsınız,17,Ç|ek|os|lovak|yal|ı|la|şt|ı|ram|ad|ıkl|ar|ımız|dan|mış|sınız
+Qwen 2.5,Muvaffakiyetsizleştiricileştiriveremeyebileceklerimizdenmişsinizcesine,25,M|uv|aff|aki|y|ets|iz|leştir|ic|ile|ştir|iver|em|ey|ebile|cek|ler|im|iz|den|miş|sin|iz|ces|ine
+BERTurk,ev,1,ev
+BERTurk,kitap,1,kitap
+BERTurk,fatura,1,fatura
+BERTurk,öğretmenlerimizden,4,öğretmenleri|##mi|##z|##den
+BERTurk,kütüphanedekilerden,3,kütüphane|##dekiler|##den
+BERTurk,faturalandırılmamış,3,fatura|##landır|##ılmamış
+BERTurk,gidemeyeceğimizi,3,gide|##meyeceğim|##izi
+BERTurk,güzelleştirilemeyecek,4,güzel|##leştir|##ile|##meyecek
+BERTurk,değerlendirilemeyeceğinden,5,değerlendir|##ile|##meyeceği|##nde|##n
+BERTurk,kullanılamayabileceklerinden,4,kullanıl|##amaya|##bilecek|##lerinden
+BERTurk,Çekoslovakyalılaştıramadıklarımızdanmışsınız,10,Çek|##os|##lovak|##yalı|##laştır|##amadı|##k|##larımızdan|##mışsın|##ız
+BERTurk,Muvaffakiyetsizleştiricileştiriveremeyebileceklerimizdenmişsinizcesine,15,Mu|##va|##ff|##aki|##yet|##siz|##leştirici|##leştir|##iver|##emeye|##bilecek|##lerimizden|##miş|##siniz|##cesine
+Bilge 9B,ev,1,ev
+Bilge 9B,kitap,1,kitap
+Bilge 9B,fatura,2,f|atura
+Bilge 9B,öğretmenlerimizden,2,öğretmen|lerimizden
+Bilge 9B,kütüphanedekilerden,5,k|ütüphan|ed|ek|ilerden
+Bilge 9B,faturalandırılmamış,4,f|atural|andır|ılmamış
+Bilge 9B,gidemeyeceğimizi,3,gid|emey|eceğimizi
+Bilge 9B,güzelleştirilemeyecek,3,güzel|leştir|ilemeyecek
+Bilge 9B,değerlendirilemeyeceğinden,4,değer|lendir|il|emeyeceğinden
+Bilge 9B,kullanılamayabileceklerinden,5,kullan|ıl|amay|abilecek|lerinden
+Bilge 9B,Çekoslovakyalılaştıramadıklarımızdanmışsınız,9,Çek|oslov|ak|yal|ılaştır|amadık|larımızdan|mış|sınız
+Bilge 9B,Muvaffakiyetsizleştiricileştiriveremeyebileceklerimizdenmişsinizcesine,15,M|uv|affak|iyet|siz|leştir|ic|ileştir|iver|emey|ebilecek|lerimizden|miş|siniz|cesine

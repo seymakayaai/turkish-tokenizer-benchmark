@@ -1,0 +1,13 @@
+# Words used to show how tokenizers split Turkish morphology (one per line).
+ev
+kitap
+fatura
+öğretmenlerimizden
+kütüphanedekilerden
+faturalandırılmamış
+gidemeyeceğimizi
+güzelleştirilemeyecek
+değerlendirilemeyeceğinden
+kullanılamayabileceklerinden
+Çekoslovakyalılaştıramadıklarımızdanmışsınız
+Muvaffakiyetsizleştiricileştiriveremeyebileceklerimizdenmişsinizcesine

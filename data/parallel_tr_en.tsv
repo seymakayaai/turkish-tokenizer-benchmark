@@ -1,0 +1,27 @@
+# Parallel Turkish-English sentences written for this benchmark (no third-party text).
+# Format: turkish<TAB>english
+tr	en
+Bugün hava çok güzel, parkta yürüyüş yapmayı düşünüyorum.	The weather is very nice today, I am thinking of taking a walk in the park.
+Toplantıyı yarın sabah saat ona ertelememiz gerekiyor.	We need to postpone the meeting to ten o'clock tomorrow morning.
+Siparişiniz kargoya verilmiştir ve üç iş günü içinde teslim edilecektir.	Your order has been shipped and will be delivered within three business days.
+Faturanızın son ödeme tarihi 15 Ocak 2027'dir.	The due date of your invoice is January 15, 2027.
+Toplam tutara KDV dahildir.	VAT is included in the total amount.
+Fiş üzerindeki vergi numarası okunamadığı için işlem tamamlanamadı.	The transaction could not be completed because the tax number on the receipt could not be read.
+Elektrik faturasındaki tüketim miktarı geçen aya göre yüzde yirmi arttı.	The consumption on the electricity bill increased by twenty percent compared to last month.
+Kredi başvurunuz değerlendirme sürecindedir.	Your loan application is under review.
+Hesabınızdan yapılan son işlemleri görüntülemek için mobil uygulamaya giriş yapınız.	Please log in to the mobile app to view the latest transactions on your account.
+Rüzgar santrallerinin üretim tahminleri hava durumu verilerine büyük ölçüde bağlıdır.	Production forecasts of wind power plants depend heavily on weather data.
+Güneş enerjisi üretimi öğle saatlerinde en yüksek seviyesine ulaşır.	Solar power generation reaches its highest level around noon.
+Yapay zekâ modellerinin Türkçe metinlerdeki başarısı hâlâ geliştirilmeye açıktır.	The performance of AI models on Turkish texts still has room for improvement.
+Öğrencilerin sınav sonuçları önümüzdeki hafta açıklanacakmış.	Apparently the students' exam results will be announced next week.
+Gelemeyeceğini önceden haber verseydin başka birini çağırırdık.	If you had told us in advance that you could not come, we would have invited someone else.
+Kitaplarımızı kütüphaneye geri götürmeyi unutmuşuz.	It seems we forgot to take our books back to the library.
+Bu belgenin aslını noterden onaylatmanız gerekmektedir.	You need to have the original of this document certified by a notary.
+Müşteri hizmetlerine ulaşmak için lütfen hattan ayrılmayınız.	Please stay on the line to reach customer service.
+Çalıştırılamayan betikler günlük dosyasına kaydedilmektedir.	Scripts that cannot be run are being recorded in the log file.
+İstanbul'dan Ankara'ya giden hızlı tren saat kaçta kalkıyor?	What time does the high-speed train from Istanbul to Ankara depart?
+Annemlerin evine giderken yolda markete uğradık.	We stopped by the market on the way to my parents' house.
+Sözleşmenin feshedilmesi durumunda cayma bedeli tahsil edilecektir.	In case of termination of the contract, a cancellation fee will be charged.
+Gönderdiğiniz belgeleri inceledikten sonra size geri dönüş yapacağız.	We will get back to you after reviewing the documents you sent.
+Bu kadar kısa sürede hazırlanabileceğini tahmin etmemiştik.	We had not expected that it could be prepared in such a short time.
+Veri setindeki eksik değerler doldurulmadan model eğitilmemelidir.	The model should not be trained before the missing values in the dataset are filled.
